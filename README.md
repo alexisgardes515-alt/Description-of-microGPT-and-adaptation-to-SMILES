@@ -20,7 +20,7 @@ Adaptation of Andrej Karpathy's [microGPT](https://github.com/karpathy) (a GPT-s
 
 Small model: 1 layer, 16-dim embeddings, 4 heads, ~4.9k parameters; 6,000 steps (~20 h on CPU). Target was 50 % validity. Generated molecules are novel (none found in the training set on the sampled run), but most errors are unclosed rings and aromaticity (kekulization) failures.
 
-![TMAP of training (blue) vs generated (red) molecules](results/tmap_model_1.png) <!-- [to be completed: screenshot of tmap_model_1.html] -->
+![TMAP of training (blue) vs generated (red) molecules](tmap_model_1_screenshot.jpg) <!-- [to be completed: screenshot of tmap_model_1.html] -->
 
 ## Repository content
 | File | Description |
