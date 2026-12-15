@@ -37,4 +37,4 @@ Small model: 1 layer, 16-dim embeddings, 4 heads, ~4.9k parameters; 6,000 steps 
 3. Set `num_steps` in the training cell (it is `0` in the saved notebook, which reloads a checkpoint). Trained checkpoints are not included in the repo, so expect several hours of CPU training.
 
 ## Credits
-Base model: Andrej Karpathy's microGPT. SMILES tokenizer: pyPhysChem ([to be completed: supervisor name], provided during the internship). Adaptation, training, evaluation and visualisation: Alexis Gardes.
+Base model: Andrej Karpathy's microGPT. SMILES tokenizer: pyPhysChem (Romuald Poteau, provided during the internship). Adaptation, training, evaluation and visualisation: Alexis Gardes.
