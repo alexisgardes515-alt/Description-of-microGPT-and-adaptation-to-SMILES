@@ -36,7 +36,7 @@ Small model: 1 layer, 16-dim embeddings, 4 heads, ~4.9k parameters; 6,000 steps 
 2. Open `micro_gpt_apllied_to_smiles.ipynb` and replace the Windows paths (dataset, checkpoint folder) with your own.
 3. Set `num_steps` in the training cell (it is `0` in the saved notebook, which reloads a checkpoint). Trained checkpoints are not included in the repo, so expect several hours of CPU training.
 
-### The full internship report (in French) is available in this repository: internship_report.pdf
+### The full internship report (in French) is available in this repository: Internship report GARDES Alexis.pdf
 
 ## Credits
 Base model: Andrej Karpathy's microGPT. SMILES tokenizer: pyPhysChem (Romuald Poteau, provided during the internship). Adaptation, training, evaluation and visualisation: Alexis Gardes.
